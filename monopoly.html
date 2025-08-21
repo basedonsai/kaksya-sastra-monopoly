@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space Monopoly Rules</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Orbitron for a futuristic feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for the page */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0c1427; /* Deep space blue */
+            background-image: 
+                radial-gradient(white, rgba(255,255,255,.2) 2px, transparent 40px),
+                radial-gradient(white, rgba(255,255,255,.15) 1px, transparent 30px),
+                radial-gradient(white, rgba(255,255,255,.1) 2px, transparent 40px),
+                radial-gradient(rgba(255,255,255,.4), rgba(255,255,255,.1) 2px, transparent 30px);
+            background-size: 550px 550px, 350px 350px, 250px 250px, 150px 150px; 
+            background-position: 0 0, 40px 60px, 130px 270px, 70px 100px;
+        }
+        .title-font {
+            font-family: 'Orbitron', sans-serif;
+        }
+        /* Style for the accordion content panel for smooth transition */
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out;
+        }
+        /* Custom glow effect for the title */
+        .text-glow {
+            text-shadow: 0 0 8px rgba(169, 214, 255, 0.5), 0 0 20px rgba(169, 214, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="text-gray-200 min-h-screen antialiased">
+
+    <!-- Main Container -->
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 max-w-4xl">
+
+        <!-- Header -->
+        <header class="text-center mb-8 md:mb-12">
+            <h1 class="title-font text-4xl sm:text-5xl md:text-6xl font-bold text-white text-glow tracking-widest uppercase">
+                Space Monopoly
+            </h1>
+            <p class="text-lg text-blue-300 mt-2">Kaksya Sastra - Space Day</p>
+        </header>
+
+        <!-- Rules Accordion -->
+        <div id="rules-accordion" class="space-y-4">
+
+            <!-- Rule Category: Objective -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">1. Objective</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <div class="p-5 pt-0 text-gray-300">
+                        <p class="text-lg">The goal is to be the first player to successfully establish a colony and return to the starting point. This is achieved by first building all <strong>five of your domes</strong> in your designated quadrant, and then successfully traveling around the board to <strong>land on or pass Go</strong>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rule Category: Setup -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">2. Setup</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <ul class="p-5 pt-0 text-gray-300 list-disc list-inside space-y-3">
+                        <li><strong>Starting Capital:</strong> Each player begins with $900, distributed as: one $500, two $100s, two $50s, two $20s, four $10s, three $5s, and five $1s.</li>
+                        <li><strong>Board Prep:</strong> Lay out the game board. Shuffle the Chance and Community Chest decks separately and place them face down on their designated spaces.</li>
+                        <li><strong>Bank Assets:</strong> The bank holds all Title Deed cards, domes, and resources. Place the Title Deeds next to their corresponding properties on the board for easy access.</li>
+                        <li><strong>Player Tokens & Quadrants:</strong> Each player chooses a token and places it on the "Go" space. Each token has a unique symbol that corresponds to one of the four colored quadrants on the board. This quadrant is your personal territory where you, and only you, can build your domes.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Rule Category: Turn Sequence -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">3. Turn Sequence</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <ul class="p-5 pt-0 text-gray-300 list-disc list-inside space-y-3">
+                        <li><strong>Movement:</strong> On your turn, roll both dice and move your token clockwise that exact number of spaces.</li>
+                        <li><strong>Rolling Doubles:</strong> If you roll doubles, you get to take another turn after your first one is complete. However, if you roll doubles three times in a row, your turn ends immediately, and you must go directly to Jail.</li>
+                        <li><strong>Space Actions:</strong> Once you land on a space, you must perform the action associated with it (e.g., buying property, paying rent, drawing a card).</li>
+                        <li><strong>Passing Go:</strong> Each time you pass over or land on the "Go" space, you collect a $200 salary from the bank.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Rule Category: Properties -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">4. Properties</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <ul class="p-5 pt-0 text-gray-300 list-disc list-inside space-y-3">
+                        <li><strong>Unowned Property:</strong> If you land on a property that no one owns, you may buy it from the bank for the price listed on the board. If you choose not to buy it, the property is immediately auctioned off by the bank to the highest bidder. You may not participate in the bidding for a property you declined to buy. If no one bids, the property remains unowned.</li>
+                        <li><strong>Owned Property:</strong> If you land on an opponent's property, you must pay them rent. The owner <strong>must ask you for the rent</strong> before the next player rolls the dice. If they forget to ask, you don't have to pay!</li>
+                        <li><strong>Color Sets & Rent:</strong> Owning all properties of a single color group (a monopoly) doubles the rent for all properties in that set. Rent is increased even further if the owner has also built domes in their quadrant.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Rule Category: Domes and Resources -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">5. Domes & Resources</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                     <ul class="p-5 pt-0 text-gray-300 list-disc list-inside space-y-3">
+                        <li><strong>Building Blocks:</strong> Resources are the currency used to construct domes. They are essential for winning the game.</li>
+                        <li><strong>Dome Cost:</strong> You can build a small dome for <strong>3 resources</strong> or a large dome for <strong>5 resources</strong>. While not explicitly stated, large domes likely provide a greater rent bonus.</li>
+                        <li><strong>Construction Rules:</strong> You can only build domes during your turn, and you may only build in your designated quadrant. You are limited to building only one dome per turn.</li>
+                        <li><strong>Permanent Structures:</strong> Once built, domes are permanent. They cannot be sold back to the bank or traded with other players.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Rule Category: How to Gain Resources -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">6. How to Gain Resources</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <ul class="p-5 pt-0 text-gray-300 list-disc list-inside space-y-3">
+                        <li><strong>Standard Purchase:</strong> You have the option to buy one resource from the bank for $25 whenever you: buy a property, land on a property you already own, or land on an opponent's property (after paying rent).</li>
+                        <li><strong>Color Set Bonus:</strong> If you own a full color set, you can buy up to three resources for $25 each on your turn. If you land on a property within a set an opponent owns, you may buy one resource from the bank for $50.</li>
+                        <li><strong>Cards:</strong> Chance and Community Chest cards may instruct you to collect resources.</li>
+                        <li><strong>Gravity Loss Space:</strong> When you land here, you must place one of your resources on the space. If you have none, you must pay the bank $25, and the bank places one for you. Any player who subsequently passes over this space may collect all resources accumulated there.</li>
+                        <li><strong>Wild Times Space:</strong> When you land here, you can steal one resource from any other player. If no other player has a resource, you choose an opponent. That opponent must pay the bank $25 for a resource, which they then must give to you.</li>
+                        <li><strong>Player Trades:</strong> You can freely trade or barter for resources with other players, negotiating your own deals (e.g., trading money, properties, or future favors for resources).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Rule Category: Warp Run Spaces -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">7. Warp Run Spaces</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <ul class="p-5 pt-0 text-gray-300 list-disc list-inside space-y-3">
+                        <li><strong>Fast Travel:</strong> When you land on a Warp Run space, you may pay the bank $50 to immediately travel to any space up to the *next* Warp Run space on the board. You then perform the action of your destination space.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Rule Category: Special Spaces & Cards -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">8. Special Spaces & Cards</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <ul class="p-5 pt-0 text-gray-300 list-disc list-inside space-y-3">
+                        <li><strong>Chance / Community Chest:</strong> If you land on one of these spaces, draw the top card from the corresponding deck, follow its instructions immediately, and then return the card to the bottom of the deck.</li>
+                        <li><strong>Free Parking / Just Visiting:</strong> These are neutral spaces. If you land on them, nothing happens and your turn ends.</li>
+                        <li><strong>Go to Jail:</strong> If you land on this space, or are sent here by a card or by rolling three consecutive doubles, you must move your token directly to the "In Jail" space. You do not collect $200 for passing Go on the way. Standard Monopoly rules for getting out of jail apply (paying a fine, using a card, or rolling doubles within three turns).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Rule Category: Selling & Trading -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">9. Selling & Bankruptcy</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <ul class="p-5 pt-0 text-gray-300 list-disc list-inside space-y-3">
+                        <li><strong>Liquidating Assets:</strong> If you are short on cash, you can sell resources back to the bank for $25 each. You can also sell properties back to the bank for the "Resale Value" printed on the Title Deed card.</li>
+                        <li><strong>Resource Purchase Freeze:</strong> If you are forced to sell a property to pay a debt to another player, a special rule applies: during that specific transaction, neither you (the seller) nor the other player (the creditor) are allowed to purchase resources.</li>
+                        <li><strong>Bankruptcy:</strong> If you owe a debt that you cannot pay, even after selling all your resources and properties, you are declared bankrupt and are out of the game. All your assets are turned over to the player or bank you owed money to.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Rule Category: Winning -->
+            <div class="accordion-item bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 rounded-lg shadow-lg overflow-hidden">
+                <button class="accordion-header w-full flex justify-between items-center text-left p-5 focus:outline-none">
+                    <h2 class="text-xl md:text-2xl font-bold title-font text-blue-300">10. Winning the Game</h2>
+                    <svg class="w-6 h-6 text-blue-300 transform transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </button>
+                <div class="accordion-content">
+                    <p class="p-5 pt-0 text-gray-300 text-lg">The endgame is a two-step process. First, you must successfully build your fifth and final dome in your quadrant. After that, your new objective is to race around the board. The first player who has already built all five domes to then land on or pass the <strong>Go</strong> space is declared the winner!</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // JavaScript for the accordion functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const accordionItems = document.querySelectorAll('.accordion-item');
+
+            accordionItems.forEach(item => {
+                const header = item.querySelector('.accordion-header');
+                const content = item.querySelector('.accordion-content');
+                const icon = header.querySelector('svg');
+
+                header.addEventListener('click', () => {
+                    // Close all other accordion items
+                    accordionItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            const otherContent = otherItem.querySelector('.accordion-content');
+                            const otherIcon = otherItem.querySelector('.accordion-header svg');
+                            otherContent.style.maxHeight = null;
+                            otherIcon.classList.remove('rotate-180');
+                        }
+                    });
+
+                    // Toggle the clicked item
+                    if (content.style.maxHeight) {
+                        content.style.maxHeight = null;
+                        icon.classList.remove('rotate-180');
+                    } else {
+                        content.style.maxHeight = content.scrollHeight + 'px';
+                        icon.classList.add('rotate-180');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
